@@ -35,7 +35,7 @@ export function ShoppingIndex() {
                     </div>
                     <div>
                         <button className="btn btn-warning bi bi-cart position-relative"  data-bs-toggle="offcanvas" data-bs-target="#offcanvasWithBothOptions" aria-controls="offcanvasWithBothOptions">
-                            <span className="position-absolute badge rounded rounded-circle bg-danger text-white">{cartCount}</span>
+                            <span className="position-absolute badge rounded rounded-circle bg-success text-white">{cartCount}</span>
                         </button>
 
 
